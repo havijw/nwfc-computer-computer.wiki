@@ -1,5 +1,3 @@
-# Using Computer-Computer
-
 This document outlines the intended steps to use Computer-Computer to create an initial placement of students in courses.
 
 1. Create a course information spreadsheet with the columns below. The column titles do not need to match, but the columns must be in the right order.
